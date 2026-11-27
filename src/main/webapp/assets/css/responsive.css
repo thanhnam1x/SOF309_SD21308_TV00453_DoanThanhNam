@@ -1,0 +1,134 @@
+/* ==========================================================================
+   Apollo Clinic - Đồng bộ Responsive (@media) cho mọi kích thước màn hình
+   Hỗ trợ: Điện thoại nhỏ, Smartphone, Tablet, Laptop, Màn hình lớn
+   ========================================================================== */
+
+/* 1. Màn hình lớn (Desktop >= 1200px) */
+@media (min-width: 1200px) {
+    .main-content {
+        padding: 2rem 2.5rem;
+    }
+}
+
+/* 2. Tablet ngang & Laptop nhỏ (992px - 1199.98px) */
+@media (max-width: 1199.98px) {
+    :root {
+        --sidebar-width: 230px;
+    }
+    .main-content {
+        padding: 1.5rem;
+    }
+    .brand-panel {
+        padding: 2rem 1.5rem !important;
+    }
+    .apollo-logo-lg .apollo-logo-title {
+        font-size: 1.25rem;
+        letter-spacing: 0.05em;
+    }
+    .apollo-logo-lg .apollo-logo-tagline {
+        font-size: 0.54rem;
+        letter-spacing: 0.2em;
+    }
+}
+
+/* 3. Tablet dọc & Điện thoại lớn (<= 991.98px) */
+@media (max-width: 991.98px) {
+    .main-content {
+        padding: 1.25rem;
+    }
+    .auth-page .p-5,
+    .auth-page .p-md-5 {
+        padding: 1.75rem 1.25rem !important;
+    }
+    .apollo-logo-lg .apollo-logo-title {
+        font-size: 1.08rem;
+        letter-spacing: 0.04em;
+    }
+    .apollo-logo-lg .apollo-logo-tagline {
+        font-size: 0.46rem;
+        letter-spacing: 0.16em;
+    }
+}
+
+/* 4. Điện thoại & Thiết bị nhỏ (<= 767.98px) */
+@media (max-width: 767.98px) {
+    /* Main content chiếm toàn bộ chiều ngang khi sidebar chuyển thành drawer */
+    .main-content {
+        padding: 1rem 0.85rem;
+    }
+
+    /* Tăng kích thước vùng chạm (touch target >= 44px) cho trải nghiệm di động thoải mái */
+    .btn,
+    .form-control,
+    .form-select,
+    .sidebar-link {
+        min-height: 44px;
+    }
+
+    /* Tiêu đề trang và các nút hành động xếp dọc gọn gàng trên mobile */
+    .page-header-actions {
+        flex-direction: column;
+        align-items: flex-start !important;
+        gap: 0.75rem;
+    }
+
+    .page-header-actions .btn {
+        width: 100%;
+    }
+
+    /* Tối ưu bảng dữ liệu trên màn hình nhỏ */
+    .table td,
+    .table th {
+        font-size: 0.875rem;
+        padding: 0.6rem 0.5rem;
+        white-space: nowrap;
+    }
+
+    /* Tối ưu các trang Auth trên điện thoại */
+    .auth-page {
+        padding: 1rem 0.5rem;
+        align-items: flex-start;
+    }
+
+    .brand-panel {
+        padding: 1.75rem 1.5rem !important;
+        text-align: center;
+    }
+
+    .brand-panel .d-flex {
+        justify-content: center;
+    }
+
+    .brand-panel .lead {
+        font-size: 0.95rem;
+        margin-bottom: 0;
+    }
+}
+
+/* 5. Điện thoại màn hình rất nhỏ (<= 575.98px) */
+@media (max-width: 575.98px) {
+    html {
+        font-size: 15px;
+    }
+
+    .navbar-top .apollo-logo-title {
+        font-size: 1.05rem;
+    }
+    .navbar-top .apollo-logo-tagline {
+        font-size: 0.45rem;
+        letter-spacing: 0.15em;
+    }
+
+    /* Ẩn chữ vai trò quá dài trên topbar nếu màn hình quá hẹp */
+    .navbar-user-role {
+        display: none;
+    }
+
+    .card-custom {
+        border-radius: var(--border-radius-md);
+    }
+
+    .modal-dialog {
+        margin: 0.5rem;
+    }
+}

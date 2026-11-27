@@ -1,0 +1,37 @@
+/* ==========================================================================
+   Apollo Clinic - Giao diện Đăng nhập & Đăng ký (Auth Pages - UMC Care Style)
+   ========================================================================== */
+.auth-page {
+    background: linear-gradient(135deg, #dcebff 0%, #eef5ff 50%, #f8fbff 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem 0;
+}
+
+.login-card,
+.register-card {
+    border: 1px solid #d7e6fa;
+    border-radius: var(--border-radius-xl);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+}
+
+.brand-panel {
+    background: linear-gradient(160deg, #dbeafe 0%, #eff6ff 60%, #f8fbff 100%);
+    border-right: 1px solid #d7e6fa;
+    color: var(--text-main);
+}
+
+@media (max-width: 767.98px) {
+    .brand-panel {
+        border-right: none;
+        border-bottom: 1px solid #d7e6fa;
+    }
+}
+
+.auth-logo-pill {
+    background: linear-gradient(135deg, #e1efff 0%, #edf5ff 100%);
+    border: 1px solid #c7dfff;
+}

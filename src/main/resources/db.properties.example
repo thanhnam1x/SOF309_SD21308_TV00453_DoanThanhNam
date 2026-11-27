@@ -1,0 +1,24 @@
+# ===================================================================
+# Mẫu cấu hình database Apollo Clinic (db.properties.example)
+#
+# HƯỚNG DẪN CHO THÀNH VIÊN MỚI KHI PULL/CLONE CODE:
+# 1. Copy file này thành: src/main/resources/db.properties
+# 2. Chọn 1 trong 2 chế độ bên dưới (bỏ dấu # ở dòng tương ứng nếu cần)
+#
+# Lưu ý: db.properties đã nằm trong .gitignore - KHÔNG bị đẩy lên GitHub.
+# Thứ tự ưu tiên: Giá trị khác rỗng trong db.properties > Biến môi trường OS > Mặc định.
+# ===================================================================
+
+# --- CHẾ ĐỘ 1: Kết nối Database chung của nhóm qua Tailscale (Khuyên dùng) ---
+db.url=jdbc:mysql://100.82.42.124:3307/apollo_clinic?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Ho_Chi_Minh&characterEncoding=UTF-8
+db.username=root
+# Điền mật khẩu MySQL của máy chủ nhóm (hỏi trưởng nhóm để lấy mật khẩu)
+db.password=
+
+# --- CHẾ ĐỘ 2: Nếu chạy MySQL trên máy cá nhân (Localhost) ---
+# db.url=jdbc:mysql://localhost:3306/apollo_clinic?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Ho_Chi_Minh&characterEncoding=UTF-8
+# db.username=root
+# db.password=
+
+# Số kết nối tối đa của Connection Pool
+db.pool.size=10

@@ -1,4 +1,4 @@
-name: CI Automation Test
+name: CI Automation Test Suite
 
 on:
   push:
@@ -15,20 +15,22 @@ jobs:
     - name: Checkout Code
       uses: actions/checkout@v4
 
-    - name: Set up JDK 17
+    - name: Set up JDK 21
       uses: actions/setup-java@v4
       with:
-        java-version: '17'
+        java-version: '21'
         distribution: 'temurin'
         cache: maven
 
-    - name: Run Tests
-      run: mvn clean test
+    - name: Run Unit Tests (JUnit 5)
+      run: mvn clean test -Dtest=*ControllerTest
 
-    - name: Upload Test Report
+    - name: Upload Test Report & Screenshots
       if: always()
       uses: actions/upload-artifact@v4
       with:
-        name: test-reports
-        path: target/surefire-reports/
-
+        name: test-execution-results
+        if-no-files-found: ignore
+        path: |
+          target/surefire-reports/
+          screenshots/

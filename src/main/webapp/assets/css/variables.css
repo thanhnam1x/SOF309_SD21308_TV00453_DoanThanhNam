@@ -1,0 +1,46 @@
+/* ==========================================================================
+   Apollo Clinic - Biến màu sắc, kích thước và font chữ dùng chung (CSS Variables)
+   Bảng màu: UMC Care Inspired (Icy Sky Background + Royal Medical Blue #1D63D8)
+   ========================================================================== */
+:root {
+    --primary-color: #1d63d8;
+    --primary-dark: #164eb0;
+    --primary-light: #e8f1ff;
+    --accent-teal: #0ea5e9;
+    --accent-teal-light: #e0f2fe;
+
+    --brand-logo-color: #1d63d8;
+    --navbar-bg: linear-gradient(90deg, #e1efff 0%, #edf5ff 100%);
+    --secondary-color: #1e3a5f;
+    --text-main: #1e293b;
+    --text-muted: #5b6e87;
+    --bg-body: #eef5ff;
+    --bg-surface: #ffffff;
+    --border-color: #d7e6fa;
+
+    /* Đồng bộ Bootstrap 5 Theme Variables */
+    --bs-primary: #1d63d8;
+    --bs-primary-rgb: 29, 99, 216;
+    --bs-success: #16a34a;
+    --bs-success-rgb: 22, 163, 74;
+    --bs-info: #2563eb;
+    --bs-info-rgb: 37, 99, 235;
+    --bs-warning: #d97706;
+    --bs-warning-rgb: 217, 119, 6;
+    --bs-danger: #dc2626;
+    --bs-danger-rgb: 220, 38, 38;
+    --bs-link-color: #1d63d8;
+    --bs-link-hover-color: #164eb0;
+    --bs-body-bg: #eef5ff;
+    --bs-body-color: #1e293b;
+
+    --navbar-height: 64px;
+    --sidebar-width: 260px;
+    --border-radius-md: 0.6rem;
+    --border-radius-lg: 0.9rem;
+    --border-radius-xl: 1.15rem;
+
+    --shadow-sm: 0 2px 6px 0 rgb(29 99 216 / 0.05);
+    --shadow-md: 0 6px 18px -2px rgb(29 99 216 / 0.09);
+    --shadow-lg: 0 14px 32px -6px rgb(29 99 216 / 0.14);
+}

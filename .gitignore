@@ -21,6 +21,10 @@ bin/
 *.jar
 *.war
 
+# Secrets / DB Config
+src/main/resources/db.properties
+.env
+
 # Private / Lecturer materials (Không đưa lên Git của SV)
 *.pdf
 *.docx
